@@ -8,19 +8,12 @@ AstroPull connects to one or more ASIAIR and Seestar devices over your home Wi-F
 
 ## Download
 
-**[Download the latest AstroPull.exe from the Releases page](## Download
-
 **[Download the latest AstroPull.exe from the Releases page](https://github.com/Shady-Hill-AP/AstroPull/releases/latest)**
 
 > **Windows SmartScreen / Antivirus warning**  
 > Because the program is not yet code-signed, Windows will show a warning the first time you run it.  
 > Click **More info** → **Run anyway**.  
 > You can also right-click the `.exe` → **Properties** → check **Unblock** → OK.)**
-
-> **Windows SmartScreen / Antivirus warning**  
-> Because the program is not yet code-signed, Windows will show a warning the first time you run it.  
-> Click **More info** → **Run anyway**.  
-> You can also right-click the `.exe` → **Properties** → check **Unblock** → OK.
 
 ---
 
