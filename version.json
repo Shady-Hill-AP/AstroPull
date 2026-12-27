@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/Shady-Hill-AP/AstroPull/releases/download/v1.1.0/AstroPull.exe",
-  "notes": "Initial public release of AstroPull v1.1.0."
+  "version": "1.2.0",
+  "url": "https://github.com/Shady-Hill-AP/Astro-Tidy/releases/latest/download/AstroTidy.exe",
+  "notes": "Review every change before it happens, undo after restarting, Blink & Grade, Scan for Obstructions, Review Bad Frames, Review Removed Files, damaged image check, exposure totals and red night mode. Files are never overwritten."
 }
