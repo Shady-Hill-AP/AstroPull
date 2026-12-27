@@ -1,5 +1,5 @@
 {
   "version": "1.2.0",
-  "url": "https://github.com/Shady-Hill-AP/Astro-Tidy/releases/latest/download/AstroTidy.exe",
-  "notes": "Review every change before it happens, undo after restarting, Blink & Grade, Scan for Obstructions, Review Bad Frames, Review Removed Files, damaged image check, exposure totals and red night mode. Files are never overwritten."
+  "url": "https://github.com/Shady-Hill-AP/AstroPull/releases/download/v1.2.0/AstroPull.exe",
+  "notes": "Finds cloudy and blocked frames, adds Blink & Grade and Review Bad Frames, N.I.N.A. support, color view for mono cameras, red night mode, and fixes for ghost images. All frames now go under Frames."
 }
