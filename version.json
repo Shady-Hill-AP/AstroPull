@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/Shady-Hill-AP/AstroPull/releases/download/v1.2.0/AstroPull.exe",
-  "notes": "Finds cloudy and blocked frames, adds Blink & Grade and Review Bad Frames, N.I.N.A. support, color view for mono cameras, red night mode, and fixes for ghost images. All frames now go under Frames."
+  "version": "1.2.1",
+  "url": "https://github.com/Shady-Hill-AP/AstroPull/releases/download/v1.2.1/AstroPull.exe",
+  "notes": "Uses the same folders as AstroTidy: lights by filter, night and exposure, and flats by filter and night. Frames you already have stay where they are and are not downloaded again."
 }
