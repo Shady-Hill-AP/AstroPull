@@ -22,8 +22,10 @@ Under **Assets**, click `AstroPull.exe`. There is nothing to install.
 
 **Sorts your images**
 - Puts all frames under one `Frames` folder for each object
-- Can sort lights by filter, exposure and night
+- Can sort lights by filter, night and exposure
+- Can sort flats by filter and night, with the same night numbers as your lights
 - One-click layouts for PixInsight (WBPP) and Siril
+- Uses the same folders as [AstroTidy](https://github.com/Shady-Hill-AP/Astro-Tidy)
 
 **Helps you pick your best frames**
 - **Blink & Grade** plays through your light frames, stretched, and scores each one from 0 to 100
@@ -58,6 +60,32 @@ Under **Assets**, click `AstroPull.exe`. There is nothing to install.
 6. Click **Start Live Monitoring**.
 
 If your device isn't found, press **F1** and open **Connecting by Hand** in the user guide. It has steps for ASIAIR, Seestar and N.I.N.A.
+
+---
+
+## How your folders will look
+
+With the PixInsight (WBPP) layout:
+
+```
+M 1
+  Frames
+    Lights
+      H
+        Night_1
+          300s
+    Flats
+      H
+        Night_1
+    Darks
+      300s
+    DarkFlats
+      1.5s
+    Biases
+  Stacked
+```
+
+A night runs from noon to noon, so flats taken before noon count as the night before. With the Siril layout, `lights`, `flats`, `darks`, `biases` and `process` are all inside `Frames`.
 
 ---
 
